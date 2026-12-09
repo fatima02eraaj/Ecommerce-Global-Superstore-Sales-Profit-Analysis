@@ -1,3 +1,7 @@
+<img width="657" height="660" alt="Screenshot 2026-12-09 161336" src="https://github.com/user-attachments/assets/7ed6f5c4-ae30-437a-a9c8-9c93624df4db" />
+<img width="727" height="652" alt="Screenshot 2026-12-09 161310" src="https://github.com/user-attachments/assets/0dda0731-bd08-4d92-ad64-e54f6195180e" />
+<img width="1376" height="805" alt="Screenshot 2026-12-09 161234" src="https://github.com/user-attachments/assets/ffef7d20-4f37-4c96-8051-bd6782607ca6" />
+<img width="1377" height="806" alt="Screenshot 2026-12-09 161211" src="https://github.com/user-attachments/assets/5a6466a3-50c1-44ef-9485-e12ac9a96481" />
 # Global Superstore Sales and Profit Analysis
 
 ## About the Project
@@ -58,3 +62,12 @@ The repository contains the Power BI dashboard file and screenshots of the repor
 ## Conclusion
 
 This project gave me an opportunity to apply my data analysis and visualisation skills to a business dataset. It helped me understand how raw data can be transformed into an interactive dashboard that makes business information easier to explore and interpret.
+## Dashboard Screenshots
+
+![Dashboard 1](Screenshot%202026-12-09%20161211.png)
+
+![Dashboard 2](Screenshot%202026-12-09%20161234.png)
+
+![Dashboard 3](Screenshot%202026-12-09%20161310.png)
+
+![Dashboard 4](Screenshot%202026-12-09%20161336.png)
