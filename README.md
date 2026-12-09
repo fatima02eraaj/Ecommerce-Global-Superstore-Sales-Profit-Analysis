@@ -62,12 +62,4 @@ The repository contains the Power BI dashboard file and screenshots of the repor
 ## Conclusion
 
 This project gave me an opportunity to apply my data analysis and visualisation skills to a business dataset. It helped me understand how raw data can be transformed into an interactive dashboard that makes business information easier to explore and interpret.
-## Dashboard Screenshots
 
-![Dashboard 1](Screenshot%202026-12-09%20161211.png)
-
-![Dashboard 2](Screenshot%202026-12-09%20161234.png)
-
-![Dashboard 3](Screenshot%202026-12-09%20161310.png)
-
-![Dashboard 4](Screenshot%202026-12-09%20161336.png)
